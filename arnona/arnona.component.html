@@ -1,0 +1,19 @@
+
+<h1 style="text-align: center; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">טופס בקשה להנחה בארנונה</h1>
+<button (click)="reset()">איפוס</button>
+
+<div dir = {{d}} style="background-color: aquamarine; text-align: center;font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;"><br><br>
+    <form [formGroup]="formVisit" (submit)="sendForm()">
+        <label>שם מגיש:</label><input type="text" formControlName="fullName" ><br><br>
+        <label>טלפון:</label><input type="tel" formControlName="phone"><br><br>
+        <label>כתובת:</label><input type="text" formControlName="address"><br><br>
+        <label>מספר ילדים:</label><input type="number" formControlName="countChildren"><br><br>
+        <label>הכנסה ממוצעת לנפש:</label><input type="number" formControlName="numToOne"><br><br>
+        <label>הערות:</label><input type="text" formControlName="description"><br><br>
+        <button type="submit" [disabled]="!formVisit.valid" (onclick)="checkValid()" >שלח</button><br><br>
+
+
+    </form>
+
+
+</div>
